@@ -9,21 +9,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16181b);--ink:light-dark(#1c1c1c,#e4e4e2);--mut:light-dark(#5a5a5a,#a3a6aa);--rule:light-dark(#dcdcdc,#33373c);--link:light-dark(#1F4E79,#8db4dc);--blue:light-dark(#1F4E79,#173a5a)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16181b);--ink:light-dark(#1c1c1c,#e4e4e2);--mut:light-dark(#5a5a5a,#a3a6aa);--rule:light-dark(#dcdcdc,#33373c);--link:light-dark(#1F4E79,#8db4dc)}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.5 "Source Serif 4",Georgia,serif;overflow-x:clip}
 a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
 a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 .sans{font-family:"Source Sans 3",system-ui,sans-serif}
-.wrap{min-height:100%;display:grid;grid-template-columns:minmax(260px,34%) minmax(0,1fr)}
-.id{background:var(--blue);color:#fff;padding:clamp(32px,5vh,64px) clamp(24px,3.5vw,52px);display:flex;flex-direction:column;justify-content:space-between;gap:32px}
-.id h1{font-weight:600;font-size:clamp(34px,3.4vw,46px);line-height:1.05;margin:0 0 14px}
-.id .t{font-size:17px;color:#dbe6f1;margin:0 0 22px}
-.id p.b{font-size:16.5px;line-height:1.55;margin:0;color:#fff}
-.id ul{list-style:none;margin:0;padding:0;font-size:15px}
-.id li{padding:3px 0}.id a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255,255,.4);text-underline-offset:3px}
-.ct{padding:clamp(28px,5vh,60px) clamp(22px,3.5vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px 40px;align-content:center;max-width:980px}
+.wrap{max-width:1040px;margin:0 auto;padding:clamp(32px,6vh,72px) max(5vw,20px) 40px}
+.id{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 48px;align-items:end;padding-bottom:24px;border-bottom:1px solid var(--rule)}
+.id h1{font-weight:600;font-size:clamp(34px,4vw,46px);line-height:1.05;margin:0 0 8px}
+.id .t{font-size:17px;color:var(--mut);margin:0 0 14px}
+.id p.b{font-size:17px;line-height:1.55;margin:0;max-width:62ch}
+.id ul{list-style:none;margin:0;padding:0;font-size:15px;text-align:right}
+.id li{padding:3px 0}
+.ct{padding-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px 48px}
 h2{font-family:"Source Sans 3",sans-serif;font-weight:600;font-size:13.5px;color:var(--mut);margin:0 0 6px;padding-bottom:5px;border-bottom:1px solid var(--rule)}
 .full{grid-column:1/-1}
 p{margin:0 0 6px}
@@ -33,7 +32,7 @@ p{margin:0 0 6px}
 .cv{list-style:none;margin:0;padding:0}
 .cv li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;padding:1px 0}
 .cv .d{font-family:"Source Sans 3",sans-serif;color:var(--mut);white-space:nowrap;font-size:14px;padding-top:1px}
-@media(max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}.ct{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.id{grid-template-columns:minmax(0,1fr)}.id ul{text-align:left}.ct{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
